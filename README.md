@@ -1,7 +1,7 @@
 ### Hi, I'm Eugene 👋
 
 Backend engineer who builds AI systems: Software Engineer at **Apex Fintech Solutions**, UCSB CS '26.
-I like building environments and evals for LLM agents, and training models against them.
+I'm interested in AI, distributed systems, and economics. Lately: building environments and evals for LLM agents, and training models against them.
 
 #### Selected work
 
